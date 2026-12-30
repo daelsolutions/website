@@ -77,7 +77,7 @@ export const Footer: React.FC = () => {
                 davidflodo@gmail.com
               </a>
               <a
-                href="https://wa.me/51999999999"
+                href="https://wa.me/593984765688"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 text-white/50 hover:text-accent text-sm transition-colors"

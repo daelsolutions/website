@@ -123,7 +123,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ preview = fa
             </Link>
           ) : (
             <a
-              href="https://wa.me/51999999999?text=Hola%2C%20quiero%20empezar%20mi%20proyecto%20con%20DAEL%20Solutions"
+              href="https://wa.me/593984765688?text=Hola%2C%20quiero%20empezar%20mi%20proyecto%20con%20DAEL%20Solutions"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full btn-gradient text-white font-semibold text-sm md:text-base shadow-glow hover:scale-105 transition-all duration-200"

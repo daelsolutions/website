@@ -5,7 +5,7 @@ export const company = {
   slogan: 'Tecnología que crece contigo.',
   tagline: 'Ayudamos a negocios a digitalizarse y crecer mediante soluciones tecnológicas personalizadas.',
   email: 'davidflodo@gmail.com',
-  whatsapp: '+51999999999',
+  whatsapp: '+593984765688',
   whatsappMessage: 'Hola, me interesa conocer más sobre los servicios de DAEL Solutions.',
   website: 'https://daelsolutions.com',
   founder: 'David Elías Flores',

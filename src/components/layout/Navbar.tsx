@@ -71,7 +71,7 @@ export const Navbar: React.FC = () => {
 
         {/* CTA Desktop */}
         <a
-          href="https://wa.me/51999999999?text=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20DAEL%20Solutions"
+          href="https://wa.me/593984765688?text=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20DAEL%20Solutions"
           target="_blank"
           rel="noopener noreferrer"
           className="hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-full btn-gradient text-white text-sm font-semibold shadow-glow hover:scale-105 transition-all duration-200"
@@ -113,7 +113,7 @@ export const Navbar: React.FC = () => {
             );
           })}
           <a
-            href="https://wa.me/51999999999?text=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20DAEL%20Solutions"
+            href="https://wa.me/593984765688?text=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20DAEL%20Solutions"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-2 flex items-center justify-center gap-2 px-4 py-3 rounded-xl btn-gradient text-white text-sm font-semibold"

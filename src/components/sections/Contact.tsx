@@ -36,7 +36,7 @@ const contactCards = [
     icon: MessageCircle,
     label: 'WhatsApp',
     value: '+51 999 999 999',
-    href: `https://wa.me/51999999999?text=${encodeURIComponent(company.whatsappMessage)}`,
+    href: `https://wa.me/593984765688?text=${encodeURIComponent(company.whatsappMessage)}`,
     color: 'text-green-400 bg-green-500/10 border-green-500/20',
   },
   {
@@ -132,7 +132,7 @@ export const Contact: React.FC = () => {
             {/* Quick WhatsApp CTA */}
             <div className="reveal reveal-delay-3">
               <a
-                href={`https://wa.me/51999999999?text=${encodeURIComponent(company.whatsappMessage)}`}
+                href={`https://wa.me/593984765688?text=${encodeURIComponent(company.whatsappMessage)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-3 w-full px-6 py-4 rounded-2xl bg-green-500/10 border border-green-500/25 text-green-400 font-semibold hover:bg-green-500/20 hover:border-green-500/40 transition-all duration-200"

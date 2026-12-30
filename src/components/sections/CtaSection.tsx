@@ -25,7 +25,7 @@ export const CtaSection: React.FC = () => {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <a
-              href={`https://wa.me/51999999999?text=${encodeURIComponent(company.whatsappMessage)}`}
+              href={`https://wa.me/593984765688?text=${encodeURIComponent(company.whatsappMessage)}`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-green-500 text-white font-semibold text-sm md:text-base shadow-lg hover:bg-green-600 hover:scale-105 active:scale-95 transition-all duration-200"
